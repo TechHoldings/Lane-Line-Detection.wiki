@@ -24,7 +24,7 @@ Project name: Lane Line Detection System
 3. Siti Zulaikha binti Azman 
 4. Khalid Tewfik Mohamed 
 
-** Objectives:**
+**Objectives:**
 
 1. Image processing is being implemented to detect the desired lane of the vehicle in
 order to obtain the look-ahead distance and the lane angle.
