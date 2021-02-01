@@ -1,8 +1,8 @@
-PROJECT OVERVIEW
+**PROJECT OVERVIEW**
 
-A. DEFINING THE PROJECT
+**A. DEFINING THE PROJECT**
 
-Project Summary
+**Project Summary**
 
 Detecting lane lines is a task for autonomous vehicles while driving on the road. While it
 only seems like a simple project to do, this task is a fundamental component for the
@@ -17,14 +17,14 @@ moment is OpenCV library.
 Customer: Proton Holding
 Project name: Lane Line Detection System
 
-Team Members:
+**Team Members:**
 
 1. Siti Nabihah binti Abu Bakar (Project Manager) 
 2. Siti Maimunah binti Abdul Rahman 
 3. Siti Zulaikha binti Azman 
 4. Khalid Tewfik Mohamed 
 
- Objectives:
+** Objectives:**
 
 1. Image processing is being implemented to detect the desired lane of the vehicle in
 order to obtain the look-ahead distance and the lane angle.
@@ -33,7 +33,7 @@ the video image.
 3. The system can provide high accuracy in lane deviation and headway distance
 estimation.
 
-B. PLANNING THE PROJECT
+**B. PLANNING THE PROJECT**
  Project Management Life-Cycle
 
 Work Breakdown Structure
