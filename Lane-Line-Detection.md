@@ -36,13 +36,15 @@ estimation.
 B. PLANNING THE PROJECT
  Project Management Life-Cycle
 
+Work Breakdown Structure
 ![Work Breakdown Structure (WBS)](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/WBS.png)
 
 
 
 
-
 Gantt Chart
+![Gantt Chart](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Gantt%20Chart%20Excel.png)
+![Gantt Chart](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Gantt%20Chart%20MPP.png)
 
 
 
