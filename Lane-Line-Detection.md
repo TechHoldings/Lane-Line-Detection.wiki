@@ -92,8 +92,7 @@ Project Result
 E. COMPLETING THE PROJECT
 Closing Checklist
 
- i. Customer Acceptance/Project Completion Form
-
+ i. [Customer Acceptance/Project Completion Form](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/acceptance%20form.png)
 
  ii. Lessons Learned Document 
 
