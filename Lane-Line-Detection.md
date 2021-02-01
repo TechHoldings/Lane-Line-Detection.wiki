@@ -66,7 +66,10 @@ Consolidated RAM
 
 
 C. IMPLEMENTING THE PROJECT PLAN
- Deliverables:
+
+In this phase, the Lane Line Detection will be implemented to determine whether the system is able detects the lane of the road accurately or not in good and bad weather. The outcome will be anchor to gauge how successful the system is and how good it is to be applied in real world. 
+ 
+Deliverables:
 
 * The system is successfully able to detect line on the road.
 * The detector is able to extract information about the position of the vehicle with respect to the road from the video image. 
@@ -74,14 +77,18 @@ C. IMPLEMENTING THE PROJECT PLAN
 
  Tasks and Estimated Costs
 
-Task	Estimated Costs	Notes
-Furniture	$1,000	
-Decorations	$250	wall art
-TOTAL	$1,250	estimated
- Milestone Chart
-Milestone	Scheduled Completion	Actual Completion
+Some of the task need to spend money to get it done. Because money issue is not something that people can take lightly, budget planning is one of the ways to ensure the clarity of the money usage. Each of the things that require spending money will be listed into the table before the items are even purchased and the estimated cost of each things will be stated. Once every spending costs have been identified, the team will be able to see the overall cost the project spent to be complete. 
+
+![NPV](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/NPV.png)
+
+Milestone Chart
+Milestone chart is to see whether the project is able to follow the scheduled completion dateline or not for each of the phase.
+
+![Milestone](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Milestone.png)
+
 D. EXECUTING THE PROJECT
 Project Design and coding
+
 
  [INSERT your Design - Diagrams]
 Coding
