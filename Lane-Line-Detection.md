@@ -119,12 +119,11 @@ Milestone chart is to see whether the project is able to follow the scheduled co
 D. EXECUTING THE PROJECT
 Project Design and coding
 
+![code1](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Code%201.png)
 
- [INSERT your Design - Diagrams]
-Coding
+![Code2](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Milestone.png)
 
- [INSERT your coding - screen capture of your coding]
-Coding
+![Code3](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Code%203.png)
 
 Project Result
 
