@@ -90,13 +90,19 @@ Coding
 Project Result
 
  [INSERT your output or result from your project]
+
 E. COMPLETING THE PROJECT
 Closing Checklist
 
- i. [INSERT Acceptance/Project Completion Form Sign-Off (insert FORM)]
- ii. [INSERT Lessons Learned Document (insert DOC)]
- iii. [INSERT Final Project Report (insert REPORT))]
- iv. [IClose Contract (insert CONTRACT))]
+ i. Acceptance/Project Completion Form Sign-Off 
+
+
+ ii. Lessons Learned Document 
+
+
+ iii. INSERT Final Project Report
+ iv. Close Contract
+
 F. PROJECT PRESENTATION
  
 [Lane Line Detection](https://youtu.be/qLOPjP0gPWc)
