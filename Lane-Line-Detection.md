@@ -49,7 +49,7 @@ estimation.
 
 
 
-** Risk Identification Chart (Quality, Cost, Time)**
+**Risk Identification Chart (Quality, Cost, Time)**
 
 ![Risk Identification](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Risk%20Identification%20Chart.png)
 
