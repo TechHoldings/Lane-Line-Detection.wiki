@@ -64,11 +64,9 @@ Gantt Chart
 C. IMPLEMENTING THE PROJECT PLAN
  Deliverables:
 
-[insert] Define specific completed deliverables by the end of the project.
-
-[insert]
-
-[insert]
+* The system is successfully able to detect line on the road.
+* The detector is able to extract information about the position of the vehicle with respect to the road from the video image. 
+* The system is able to provide high accuracy in lane deviation and headway distance estimation.
 
  Tasks and Estimated Costs
 
@@ -94,13 +92,13 @@ Project Result
 E. COMPLETING THE PROJECT
 Closing Checklist
 
- i. Acceptance/Project Completion Form Sign-Off 
+ i. Customer Acceptance/Project Completion Form
 
 
  ii. Lessons Learned Document 
 
 
- iii. INSERT Final Project Report
+ iii. Final Project Report
  iv. Close Contract
 
 F. PROJECT PRESENTATION
