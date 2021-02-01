@@ -161,8 +161,8 @@ Our team followed our very carefully planned budget. We did not need extra fundi
 
 Some of the task need to spend money to get it done. Because money issue is not something that people can take lightly, budget planning is one of the ways to ensure the clarity of the money usage. Each of the things that require spending money will be listed into the table before the items are even purchased and the estimated cost of each things will be stated. Once every spending costs have been identified, the team will be able to see the overall cost the project spent to be complete. 
 
- iv. Close Contract
-![contract](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Close%20Contract.png)
+ iv. [Close Contract](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Close%20Contract.png)
+
 F. PROJECT PRESENTATION
 
 [Lane Line Detection](https://youtu.be/qLOPjP0gPWc)
