@@ -50,15 +50,17 @@ Gantt Chart
  Risk Identification Chart (Quality, Cost, Time)
 
 
+
+
  Responsibility Assignment Matrices (RAM) :
 
-[insert RAM Table include Resource Responsibility, Task/Deliverable (attach a Screen capture of the table).]
 
-[Insert List for each of the members for their Roles and Responsibilities).]
 
  Project Planning Summary:
 
-Modules/Components	Budget	Schedule	Responsibility
+
+
+
 C. IMPLEMENTING THE PROJECT PLAN
  Deliverables:
 
@@ -96,5 +98,5 @@ Closing Checklist
  iii. [INSERT Final Project Report (insert REPORT))]
  iv. [IClose Contract (insert CONTRACT))]
 F. PROJECT PRESENTATION
- [Embed youtube video] or [insert your youtube video link like the example below]
-Ideaku
+ 
+[Lane Line Detection](https://youtu.be/qLOPjP0gPWc)
