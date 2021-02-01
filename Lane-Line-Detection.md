@@ -142,6 +142,25 @@ Closing Checklist
 
  iii. Final Project Report
 
+Objectives:
+
+1. Image processing is being implemented to detect the desired lane of the vehicle in
+order to obtain the look-ahead distance and the lane angle.
+2. Extract information about the position of the vehicle with respect to the road from
+the video image.
+3. The system can provide high accuracy in lane deviation and headway distance
+estimation.
+
+PROJECT SCHEDULE
+
+Our project was completed on time because of all our team members adhered to the Gantt Chart. There were some glitches throughout the process, but we were able to solve it.
+
+PROJECT BUDGET
+
+Our team followed our very carefully planned budget. We did not need extra fundings. Everything was done within the set budget.
+
+Some of the task need to spend money to get it done. Because money issue is not something that people can take lightly, budget planning is one of the ways to ensure the clarity of the money usage. Each of the things that require spending money will be listed into the table before the items are even purchased and the estimated cost of each things will be stated. Once every spending costs have been identified, the team will be able to see the overall cost the project spent to be complete. 
+
  iv. Close Contract
 
 F. PROJECT PRESENTATION
