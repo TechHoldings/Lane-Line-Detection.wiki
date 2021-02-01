@@ -61,6 +61,7 @@ Consolidated RAM
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Consolidated.png)
 
 Project Funding
+
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Project%20Funding.png)
 
 Acquisition Planning
