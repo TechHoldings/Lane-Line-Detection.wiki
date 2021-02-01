@@ -36,7 +36,7 @@ estimation.
 B. PLANNING THE PROJECT
  Project Management Life-Cycle
 
-Work Breakdown Structure (WBS) 
+![Work Breakdown Structure (WBS)](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/WBS.png)
 
 
 
