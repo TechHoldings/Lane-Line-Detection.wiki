@@ -56,6 +56,8 @@ Gantt Chart
 
  Responsibility Assignment Matrices (RAM) :
 
+![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Acquisition%20Planning.png)
+![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Acquisition%20Planning.png)
 
 
  Project Planning Summary:
@@ -92,6 +94,7 @@ Project Result
  [INSERT your output or result from your project]
 
 E. COMPLETING THE PROJECT
+
 Closing Checklist
 
  i. [Customer Acceptance/Project Completion Form](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/acceptance%20form.png)
@@ -100,6 +103,7 @@ Closing Checklist
 
 
  iii. Final Project Report
+
  iv. Close Contract
 
 F. PROJECT PRESENTATION
