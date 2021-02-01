@@ -36,66 +36,66 @@ estimation.
 **B. PLANNING THE PROJECT**
  Project Management Life-Cycle
 
-Work Breakdown Structure
+**Work Breakdown Structure**
 ![Work Breakdown Structure (WBS)](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/WBS.png)
 
 
 
 
-Gantt Chart
+**Gantt Chart**
 ![Gantt Chart](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Gantt%20Chart%20Excel.png)
 ![Gantt Chart](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Gantt%20Chart%20MPP.png)
 
 
 
 
- Risk Identification Chart (Quality, Cost, Time)
+** Risk Identification Chart (Quality, Cost, Time)**
 
 ![Risk Identification](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Risk%20Identification%20Chart.png)
 
 
- Responsibility Assignment Matrices (RAM) :
+ **Responsibility Assignment Matrices (RAM) :**
 
-Consolidated RAM
+**Consolidated RAM**
 
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Consolidated.png)
 
-Project Funding
+**Project Funding**
 
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Project%20Funding.png)
 
-Acquisition Planning
+**Acquisition Planning**
 
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Acquisition%20Planning.png)
 
-Contracting
+**Contracting**
 
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Contracting.png)
 
-Requirements Analysis
+**Requirements Analysis**
 
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Requirements%20Analysis.png)
 
-System Design
+**System Design**
 
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20System%20Design.png)
 
-System Development
+**System Development**
 
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20System%20Development.png)
 
-System Implementation
+**System Implementation**
 
 ![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20System%20Implementation.png)
 
-Project Planning Summary
+**Project Planning Summary**
 
 ![Planning](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Project%20Planning%20Summary.png)
 
 
 
 
-C. IMPLEMENTING THE PROJECT PLAN
+**C. IMPLEMENTING THE PROJECT PLAN**
 
 In this phase, the Lane Line Detection will be implemented to determine whether the system is able detects the lane of the road accurately or not in good and bad weather. The outcome will be anchor to gauge how successful the system is and how good it is to be applied in real world. 
  
