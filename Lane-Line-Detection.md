@@ -121,13 +121,13 @@ Project Design and coding
 
 ![code1](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Code%201.png)
 
-![Code2](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Milestone.png)
+![code2](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Code%202.png)
 
 ![Code3](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Code%203.png)
 
 Project Result
 
- [INSERT your output or result from your project]
+ ![result 1](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Project%20Result%201.png) ![result 2](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Project%20Result%202.png)
 
 E. COMPLETING THE PROJECT
 
