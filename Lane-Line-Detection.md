@@ -51,7 +51,7 @@ Gantt Chart
 
  Risk Identification Chart (Quality, Cost, Time)
 
-
+![Risk Identification](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Risk%20Identification%20Chart.png)
 
 
  Responsibility Assignment Matrices (RAM) :
@@ -96,7 +96,7 @@ Closing Checklist
 
  i. [Customer Acceptance/Project Completion Form](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/acceptance%20form.png)
 
- ii. Lessons Learned Document 
+ ii. [Lessons Learned Document ](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Lesson-Learned.png)
 
 
  iii. Final Project Report
