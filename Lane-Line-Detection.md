@@ -56,9 +56,9 @@ Gantt Chart
 
  Responsibility Assignment Matrices (RAM) :
 
-![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Acquisition%20Planning.png)
-![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Acquisition%20Planning.png)
+Consolidated RAM
 
+![RAM](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/RAM%20Consolidated.png)
 
  Project Planning Summary:
 
