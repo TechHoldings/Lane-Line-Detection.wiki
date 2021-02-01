@@ -112,6 +112,7 @@ Some of the task need to spend money to get it done. Because money issue is not 
 ![NPV](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/NPV.png)
 
 **Milestone Chart**
+
 Milestone chart is to see whether the project is able to follow the scheduled completion dateline or not for each of the phase.
 
 ![Milestone](https://github.com/TechHoldings/Lane-Line-Detection/blob/main/Images/Milestone.png)
