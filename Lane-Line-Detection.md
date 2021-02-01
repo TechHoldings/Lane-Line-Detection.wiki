@@ -1,0 +1,94 @@
+PROJECT OVERVIEW
+A. DEFINING THE PROJECT
+
+Project Summary
+
+Detecting lane lines is a task for autonomous vehicles while driving on the road. While it
+only seems like a simple project to do, this task is a fundamental component for the
+project. Lane line detection is a system that will be implemented in vehicles to aid and
+provide a self-driving car system. By using image processing to do recognition on the
+road lane, it will keep the car to stay on course and help the drivers with safe driving.
+The developer will do the machine training by using Neural Network technique to build
+the line detector and then build a system that detect lane lines in real-time. The project
+will need computer vision to do the detection and the available computer vision at the
+moment is OpenCV library.
+
+Customer: Proton Holding
+Project name: Lane Line Detection System
+
+Team Members:
+
+1. Siti Nabihah binti Abu Bakar (Project Manager) 
+2. Siti Maimunah binti Abdul Rahman 
+3. Siti Zulaikha binti Azman 
+4. Khalid Tewfik Mohamed 
+
+ Objectives:
+
+1. Image processing is being implemented to detect the desired lane of the vehicle in
+order to obtain the look-ahead distance and the lane angle.
+2. Extract information about the position of the vehicle with respect to the road from
+the video image.
+3. The system can provide high accuracy in lane deviation and headway distance
+estimation.
+
+B. PLANNING THE PROJECT
+ Project Management Life-Cycle
+
+
+[insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc]
+[Gantt Chart
+
+ Risk Identification Chart (Quality, Cost, Time)
+Control Element	What is likely to go wrong?	How and when will I know?	What will I do about it?
+Quality			
+Cost			
+Time			
+ Responsibility Assignment Matrices (RAM) :
+
+[insert RAM Table include Resource Responsibility, Task/Deliverable (attach a Screen capture of the table).]
+
+[Insert List for each of the members for their Roles and Responsibilities).]
+
+ Project Planning Summary:
+
+Modules/Components	Budget	Schedule	Responsibility
+C. IMPLEMENTING THE PROJECT PLAN
+ Deliverables:
+
+[insert] Define specific completed deliverables by the end of the project.
+
+[insert]
+
+[insert]
+
+ Tasks and Estimated Costs
+
+Task	Estimated Costs	Notes
+Furniture	$1,000	
+Decorations	$250	wall art
+TOTAL	$1,250	estimated
+ Milestone Chart
+Milestone	Scheduled Completion	Actual Completion
+D. EXECUTING THE PROJECT
+Project Design and coding
+
+ [INSERT your Design - Diagrams]
+Coding
+
+ [INSERT your coding - screen capture of your coding]
+Coding
+
+Project Result
+
+ [INSERT your output or result from your project]
+E. COMPLETING THE PROJECT
+Closing Checklist
+
+ i. [INSERT Acceptance/Project Completion Form Sign-Off (insert FORM)]
+ ii. [INSERT Lessons Learned Document (insert DOC)]
+ iii. [INSERT Final Project Report (insert REPORT))]
+ iv. [IClose Contract (insert CONTRACT))]
+F. PROJECT PRESENTATION
+ [Embed youtube video] or [insert your youtube video link like the example below]
+Ideaku
