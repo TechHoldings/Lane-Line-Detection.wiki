@@ -164,5 +164,5 @@ Some of the task need to spend money to get it done. Because money issue is not 
  iv. Close Contract
 
 F. PROJECT PRESENTATION
-![video](https://youtu.be/qLOPjP0gPWc)
+
 [Lane Line Detection](https://youtu.be/qLOPjP0gPWc)
